@@ -1,0 +1,92 @@
+1
+Universidade de São Paulo/Faculdade de Educação abril/2012
+Seminários de Ensino de Matemática (SEMA-FEUSP)
+Coordenador: Nílson José Machado
+Responsável: Marisa Ortegoza da Cunha
+marisa.ortegoza@gmail.com
+Simon Singh: O livro dos códigos1
+Neste livro, o autor de O último teorema de Fermat apresenta um resumo da 
+história da codificação de mensagens e descreve a evolução das técnicas 
+utilizadas, desde a antiguidade até os dias atuais. Mostra que a codificação é, hoje, 
+mais importante e estratégica do que nunca – fundamental, por exemplo, para a 
+existência de mercado digital. 
+Singh cita historiadores e analistas políticos que afirmam que, se a primeira 
+guerra mundial foi a guerra dos químicos, devido ao uso de cloro e gás mostarda; a 
+segunda, dos físicos, pela construção da bomba atômica, a terceira, se houver, 
+certamente será dos matemáticos, pelo controle que terão sobre a próxima grande 
+arma de guerra: a informação.
+Historicamente, a criptografia é precedida pela esteganografia, que consiste na
+ocultação da mensagem. Em “As Histórias”, de Heródoto (480 a.C.), constam relatos 
+de mensagens tatuadas nas cabeças raspadas de escravos para posteriormente serem 
+escondidas pelos cabelos, mensagens escritas em tabuletas, ocultas sob camadas de 
+cera, ou mesmo a utilização de tintas invisíveis na escrita sobre a casca de ovos 
+cozidos. Em 1941, o FBI descobriu que agentes alemães trocavam mensagens ocultas 
+em micropontos, que tomavam o lugar do ponto final do texto de uma carta 
+aparentemente inocente. A esteganografia continua muito presente, hoje em dia, por 
+exemplo, nas marcas ocultas das cédulas de dinheiro, como fator de segurança, assim 
+como, afirmam muitos, em mensagens e imagens divulgadas pela Internet.
+A esteganografia oculta a mensagem, mantendo sua forma; a criptografia altera 
+a forma da mensagem, ocultando seu significado.
+ 
+1 Singh, Simon. O livro dos códigos. Rio de Janeiro: Record, 1999. (446páginas) 2
+O autor descreve o empenho, ao longo dos tempos, de um lado, dos criptógrafos, 
+na busca de códigos mais e mais difíceis de serem “quebrados” e, de outro, dos 
+chamados criptoanalistas, os decodificadores, no esforço em descobrir qual a 
+estratégia adotada em cada método. Singh chega a comparar os códigos às bactérias 
+e os decifradores aos antibióticos: o fortalecimento de uns leva ao fortalecimento 
+dos outros, num processo sem fim.
+Uma cifra fraca pode ser pior do que nenhuma cifra, pela falsa sensação de 
+segurança gerada. Como exemplo disso, Singh relata a condenação e execução de 
+Maria Stuart, em 1587: a correspondência que ela trocava com seus seguidores, que 
+conspiravam a morte de sua prima, a Rainha Elizabeth, e sua posterior ascensão ao 
+trono da Inglaterra, foi interceptada e corretamente decifrada pelo secretário de 
+segurança do palácio e chefe da espionagem inglesa, Sir Francis Walsingham.
+Concomitantemente a deliciosos relatos de fatos históricos, o livro apresenta 
+um vasto repertório de técnicas de codificação/decodificação. Veremos algumas 
+delas.
+Basicamente, a codificação pode ser feita por transposição ou por substituição. 
+Na primeira, cada letra mantém sua identidade, mudando de posição; na segunda, as 
+letras mudam de identidade, retendo a posição. Muitos métodos combinam as duas 
+técnicas.
+Cifra por transposição – a mensagem é trocada por um anagrama. Um exemplo 
+simples desse método:
+Mensagem original: ISTO DEVE SER CODIFICADO
+Passo 1: ISTODEVESERCODIFICADO
+Passo 2: I T D V S R O I I A O
+ S O E E E C D F C D
+ Passo 3: I T D V S R O I I A O S O E E E C D F C D
+Mensagem codificada: ITDVSROIIAOSOEEECDFCD
+Que tal descobrir o que está escrito, a seguir?
+MSUAPRECNEITRRAASODR
+Cifra de Cesar – cifra por substituiçãoThe Internet Archive is a non-profit digital library founded in 1996 by Brewster Kahle and headquartered in San Francisco, California. It provides free access to digitized cultural and historical materials, including web pages, books, software, audio, videos, and images.
+
+Key Features and Collections
+
+• Wayback Machine: Lets users browse historical snapshots of websites and save current web pages for preservation, holding around one trillion archived web pages.
+• Texts & Books: Includes tens of millions of texts, public-domain and borrowable books, periodicals, and academic papers.
+• Audio & Concerts: Offers millions of audio files, including live concert recordings, radio news archives, and music collections.
+• Video & TV: Features millions of videos and television news broadcasts.
+• Software & Images: Hosts hundreds of thousands to millions of software programs and digital images.
+Are you looking to find an archived webpage in the Wayback Machine, download or borrow specific media (such as books, software, or audio), or learn about a particular collection?
+Internet Archive
+Internet Archive: Digital Library of Free & Borrowable Texts, Movies, Music & Wayback Machine
+Internet Archive: non-profit library of free texts, movies, software, music, websites, and more. Core metrics: Web (1T); Texts (53M); Videos (17M); Audio (14M);
+Wikipedia
+Internet Archive – Wikipédia, a enciclopédia livre
+Internet Archive: organização sem fins lucrativos (EUA, fundada em 1996 por Brewster Kahle, São Francisco; archive.org). Acervo: capturas de páginas da internet...
+Wikipedia
+Internet Archive - Wikipedia
+Internet Archive. Article · Talk. Language; Download PDF; Save; Edit · Share. "archive.org" redirects here; not to be confused with arXiv or archive.today. The ...
+YouTube·Internet Archive
+16m
+How to use the Internet Archive
+YouTube·Compilado do Código Fonte TV [OFICIAL]
+4m
+Internet Archive reaches milestone of one trillion preserved pages.
+YouTube·James Edward
+0:53
+The Internet Archive: 99 petabytes of webpages, 1 trillion ...
+Tecnoblog
+O que é o Internet Archive? • Tecnoblog
+Internet Archive: instituição sem fins lucrativos, biblioteca digital desde 1996, fundada por Brewster Kahle; preserva e dissemina conteúdos digitais e culturai...
+trilhões de dólares em livros rituais richard
